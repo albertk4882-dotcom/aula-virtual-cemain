@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registro | Environmental Cemain</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <nav class="navbar">
+    <div class="logo">
+        <a href="index.html">
+        <img src="img/logo.png" alt="Logo Cemain" style="height: 50px; vertical-align: middle;">
+        </a>
+    </div>
+    <ul class="nav-links">
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="login.html">Login</a></li>
+    </ul>
+    </nav>
+    <div class="main-content">
+        <div class="login-card">
+            <h2>Bienvenido de nuevo</h2>
+            <h2>Crea tu cuenta</h2>
+           <form id="registroForm">
+                <input type="text" name="nombre" placeholder="Nombre completo" required pattern="[A-Za-z ]{6,}" title="El nombre debe tener al menos 6 letras">
+
+                <input type="email" name="email" placeholder="Correo electrónico" required>
+
+                <input type="password" name="password" placeholder="Contraseña" required minlength="6" title="La contraseña debe tener al menos 6 caracteres">
+                
+                <button type="submit" class="btn-login">Registrarse</button>
+            </form>
+            <p style="margin-top: 20px; font-size: 0.9em;">
+                ¿No tienes cuenta? <a href="registro.html">Regístrate ahora</a>
+            </p>
+            <p style="margin-top: 20px; font-size: 0.9em;">
+                ¿Ya tienes cuenta? <a href="login.html">Inicia sesión aquí</a>
+            </p>
+        </div>
+    </div>
+
+    <footer>
+        <div class="footer-content">
+            <div>
+                <h4>Environmental Cemain</h4>
+                <p>Promovemos la innovación y capacitación ambiental integral.</p>
+            </div>
+            <div>
+                <h4>Enlaces</h4>
+                <a href="#">Términos y condiciones</a><br>
+                <a href="#">Testimonios</a>
+            </div>
+            <div>
+                <h4>Contacto</h4>
+                <p>+51 981 488 515 / 900 790 336</p>
+                <p>enviromental.cemain@gmail.com</p>
+            </div>
+        </div>
+    </footer>
+<script>
+    const form = document.querySelector('form');
+    form.addEventListener('submit', (e) => {
+        e.preventDefault(); // Evita que la página se recargue
+        alert('¡Gracias por registrarte! Ya estamos procesando tu información.');
+    });
+</script>
+</body>
+</html>
